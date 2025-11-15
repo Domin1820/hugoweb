@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hugo's Diner</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+  <style>
+  html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body class="bg-[#e7f2f2] font-sans">
+
+  <!-- NAVBAR RETRO CON TAILWIND -->
+  <nav class="bg-[#f8ecec] shadow-md">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex justify-between items-center h-20">
+        
+
+        <!-- LOGO -->
+        <div class="flex items-center space-x-3">
+          <img src="logo.png" alt="Hugo's Diner Logo" class="h-14 w-14 rounded-full">
+          <span class="text-2xl font-bold text-[#E66A5B] tracking-widest">Hugo's Diner</span>
+        </div>
+        <!-- BOTÓN MÓVIL -->
+        <div class="md:hidden">
+          <button id='menu-btn' class="text-[#E66A5B] text-3xl focus:outline-none">☰</button>
+        </div>
+        <!-- LINKS -->
+          <div class="hidden md:flex space-x-10 text-lg font-semibold">
+            <a href="#inicio" class="text-[#3A9C8F] hover:text-[#E66A5B] transition">Inicio</a>
+            <a href="#menu" class="text-[#3A9C8F] hover:text-[#E66A5B] transition">Menú</a>
+            <a href="#reservas" class="text-[#3A9C8F] hover:text-[#E66A5B] transition">Reservas</a>
+            <a href="#contacto" class="text-[#3A9C8F] hover:text-[#E66A5B] transition">Contacto</a>
+        </div>
+        <div id="mobile-menu" class="hidden flex-col space-y-4 mt-3 pb-4 text-center text-lg font-semibold border-t-2 border-[#E66A5B]">
+          <a href="#inicio" class="text-[#3A9C8F] hover:text-[#E66A5B] transition">Inicio</a>
+          <a href="#menu" class="text-[#3A9C8F] hover:text-[#E66A5B] transition">Menú</a>
+          <a href="#reservas" class="text-[#3A9C8F] hover:text-[#E66A5B] transition">Reservas</a>
+          <a href="#contacto" class="text-[#3A9C8F] hover:text-[#E66A5B] transition">Contacto</a>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+        <!-- MAIN LAYOUT -->
+    <div class="main-layout">
+        <section id="inicio">
+            <h1>HUGO´S DINER</h1>
+            <p>COMIDA REAL, PERSONAS BONITAS, JUEGOS RETRO.</p>
+            <button class="carta-button">Ver menú</button>
+        </section>
+      <div class="fondo-rosa">
+        <section id="nosotros">
+          <div class="nosotros-container">
+            <div class="nosotros-box">
+              <img src="menuburger.jpeg" alt="Interior de Hugo's Diner" class="nosotros-img">
+              <img src="menuburger.jpeg" alt="Interior de Hugo's Diner" class="nosotros-img">
+
+            </div>
+            <h2>90´s KIDS</h2>
+            <p>HECHO POR MILLENIALS PARA MILLENIALS</p>
+            <h2 class="beretro">BE RETRO MY FRIEND</h2>
+            <div class="parrafo-container">
+              <p class="parrafo">Creamos Checkpoint Gaming Lounge en 2018 y abrimos nuestro primer local en 2019 con el objetivo de crear espacios 
+                donde recrear las experiencias de juego de los años 90 y principios de los 2000.</p>
+              <p class="parrafo">Nuestra meta es devolver a nuestros clientes el entretenimiento offline, las experiencias con amigos
+                a través de la nostalgia de los videojuegos clásicos y la cultura pop de su infancia.</p>
+            </p>
+            </div>  
+            <div class="video-frame">
+            <div class="video-titlebar">
+              <span class="video-title">Hugo's Diner Promo</span>
+              <button class="video-close">✕</button>
+            </div>
+            <video class="video-content" autoplay muted loop playsinline>
+              <source src="checkpoint.mp4" type="video/mp4">
+              Tu navegador no soporta video HTML5.
+            </video>
+          </div>
+        </section>
+      </div>
+      <div class="menudiv">
+        <section id="menu">
+        </section>
+      </div>
+      <div class="wave">
+        <section id="contacto">
+          <h2>Contacto</h2>
+          <p>¿Tienes preguntas o quieres reservar? Escríbenos por WhatsApp o Instagram.</p>
+        </section>
+      </div>
+        <section id="ubicacion">
+        <h2>Ubicación</h2>
+        <p>Nos encontrarás detrás del Palacio de Justicia, en la zona de Arc de Triomf, Barcelona.</p>
+        </section>
+    </div>
+<footer>
+<div class="socials">
+<a href="https://instagram.com" target="_blank">Instagram</a>
+<a href="https://wa.me/" target="_blank">WhatsApp</a>
+<a href="mailto:hugosdiner@gmail.com">Email</a>
+</div>
+<p>© 2025 Hugo's Diner. Todos los derechos reservados.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
